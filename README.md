@@ -1,6 +1,6 @@
 # ApeLabs VR
 
-> **A physics-driven VR/PCVR experience built for high replayability and community modding.**
+> **A physics-driven VR/PCVR experience built for high replayability.**
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-VR_%7C_PCVR-blue)
