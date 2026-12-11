@@ -1,6 +1,6 @@
-# [Game Title]
+# ApeLabs VR
 
-> **[One-sentence hook describing your game—e.g., A physics-driven VR/PCVR experience built for high replayability and community modding.]**
+> **A physics-driven VR/PCVR experience built for high replayability and community modding.**
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-VR_%7C_PCVR-blue)
